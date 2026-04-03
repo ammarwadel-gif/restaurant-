@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gulf Cafe & Restaurant | أفضل كافيه في حلوان</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: #fefaf5;
+            color: #2c2c2c;
+            scroll-behavior: smooth;
+        }
+
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .navbar {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(0, 0, 0, 0.85);
+            backdrop-filter: blur(12px);
+            z-index: 1000;
+            padding: 14px 0;
+        }
+
+        .nav-flex {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.7rem;
+            font-weight: 800;
+            color: #ffb347;
+        }
+
+        .logo span {
+            color: white;
+        }
+
+        .nav-links a {
+            color: white;
+            margin-right: 28px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #ffb347;
+        }
+
+        .hero {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #1e130c 0%, #2a241e 100%);
+            display: flex;
+            align-items: center;
+            padding-top: 90px;
+        }
+
+        .hero .container {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+        }
+
+        .hero-content {
+            flex: 1.2;
+            color: white;
+        }
+
+        .hero-badge {
+            background: #ffb347;
+            display: inline-block;
+            padding: 6px 18px;
+            border-radius: 40px;
+            font-weight: 700;
+            font-size: 0.85rem;
+            color: #2c1a0c;
+            margin-bottom: 20px;
+        }
+
+        .hero-content h1 {
+            font-size: 3.8rem;
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+
+        .hero-content h1 span {
+            color: #ffb347;
+            border-bottom: 3px solid #ffb347;
+        }
+
+        .hero-desc {
+            font-size: 1.2rem;
+            margin-bottom: 35px;
+            color: #f5e7d9;
+        }
+
+        .btn-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .btn {
+            padding: 14px 32px;
+            border-radius: 60px;
+            font-weight: 700;
+            font-size: 1rem;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            transition: 0.3s;
+        }
+
+        .btn-whatsapp {
+            background-color: #25D366;
+            color: white;
+        }
+
+        .btn-whatsapp:hover {
+            background-color: #20b859;
+            transform: translateY(-3px);
+        }
+
+        .btn-maps {
+            background-color: #ea4335;
+            color: white;
+        }
+
+        .btn-maps:hover {
+            background-color: #c5221f;
+            transform: translateY(-3px);
+        }
+
+        .hero-image {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+        }
+
+        .hero-image img {
+            width: 100%;
+            max-width: 450px;
+            border-radius: 48px 20px 48px 20px;
+            box-shadow: 0 30px 40px rgba(0, 0, 0, 0.5), 0 0 0 8px rgba(255, 180, 71, 0.3);
+            object-fit: cover;
+        }
+
+        section {
+            padding: 90px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.6rem;
+            font-weight: 800;
+            margin-bottom: 50px;
+        }
+
+        .section-title:after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background: #ffb347;
+            margin: 12px auto 0;
+            border-radius: 5px;
+        }
+
+        .about-card {
+            background: white;
+            border-radius: 48px;
+            padding: 48px 40px;
+            text-align: center;
+            box-shadow: 0 20px 35px -12px rgba(0, 0, 0, 0.1);
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .about-card p {
+            font-size: 1.35rem;
+            line-height: 1.7;
+            font-weight: 500;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 30px;
+            margin-top: 20px;
+        }
+
+        .service-item {
+            background: white;
+            padding: 30px 15px;
+            text-align: center;
+            border-radius: 32px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+            border-bottom: 3px solid #ffb347;
+            transition: 0.25s;
+        }
+
+        .service-item i {
+            font-size: 2.8rem;
+            color: #ffb347;
+            margin-bottom: 18px;
+        }
+
+        .service-item h3 {
+            font-size: 1.3rem;
+            font-weight: 700;
+        }
+
+        .service-item:hover {
+            transform: translateY(-6px);
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+        }
+
+        .gallery-item {
+            overflow: hidden;
+            border-radius: 28px;
+            box-shadow: 0 15px 25px rgba(0, 0, 0, 0.1);
+            aspect-ratio: 1 / 1;
+            background: #f0e6db;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.08);
+        }
+
+        .menu-section {
+            background: linear-gradient(120deg, #f9e5c1, #fbe6ce);
+            border-radius: 70px;
+            text-align: center;
+            padding: 60px 30px;
+        }
+
+        .menu-btn {
+            background: #3b5998;
+            padding: 18px 48px;
+            font-size: 1.6rem;
+            font-weight: 800;
+            border-radius: 60px;
+            color: white;
+            display: inline-flex;
+            align-items: center;
+            gap: 18px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .menu-btn i {
+            font-size: 2rem;
+        }
+
+        .menu-btn:hover {
+            background: #2d4373;
+            transform: scale(1.02);
+        }
+
+        footer {
+            background: #11100e;
+            color: #e9e2d8;
+            padding: 50px 0 30px;
+            border-top: 5px solid #ffb347;
+        }
+
+        .footer-content {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 35px;
+        }
+
+        .footer-logo img {
+            width: 80px;
+            height: 80px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 2px solid #ffb347;
+        }
+
+        .footer-info {
+            text-align: center;
+        }
+
+        .footer-info p {
+            margin: 10px 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        .footer-info i {
+            color: #ffb347;
+        }
+
+        .footer-social a {
+            background: #2c2a27;
+            color: white;
+            width: 48px;
+            height: 48px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            font-size: 1.7rem;
+            margin: 0 8px;
+            text-decoration: none;
+            transition: 0.2s;
+        }
+
+        .footer-social a:hover {
+            background: #ffb347;
+            color: #1f1b17;
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 40px;
+            font-size: 0.85rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            margin-top: 35px;
+        }
+
+        @media (max-width: 900px) {
+            .hero-content h1 {
+                font-size: 2.5rem;
+            }
+            .hero .container {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .services-grid, .gallery-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .extra-features {
+            background: #fff5ec;
+            border-radius: 48px;
+            padding: 30px 20px;
+            margin-top: 30px;
+        }
+
+        .features-list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 18px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="navbar">
+    <div class="container nav-flex">
+        <div class="logo">GULF <span>CAFE</span></div>
+        <div class="nav-links">
+            <a href="#home">الرئيسية</a>
+            <a href="#about">عن المكان</a>
+            <a href="#services">خدماتنا</a>
+            <a href="#gallery">المعرض</a>
+            <a href="#menu">المنيو</a>
+            <a href="#footer">تواصل</a>
+        </div>
+    </div>
+</div>
+
+<section class="hero" id="home">
+    <div class="container">
+        <div class="hero-content">
+            <div class="hero-badge">🔥 حلوان - منذ 2015</div>
+            <h1>أفضل أكلات وكافيه <br> في <span>حلوان</span></h1>
+            <p class="hero-desc">اطلب دلوقتي أو اعرف موقعنا .. تجربة استثنائية مع Gulf Cafe & Restaurant</p>
+            <div class="btn-group">
+                <a href="https://wa.me/201122166715?text=أهلاً%20أريد%20الاستفسار" class="btn btn-whatsapp" target="_blank">
+                    <i class="fab fa-whatsapp"></i> واتساب
+                </a>
+                <a href="https://maps.google.com/?q=Gulf+Cafe+Helwan+Cairo" class="btn btn-maps" target="_blank">
+                    <i class="fas fa-map-marker-alt"></i> الموقع على خرائط جوجل
+                </a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="images/hero.jpg" alt="طبق شهي من Gulf Cafe">
+        </div>
+    </div>
+</section>
+
+<section id="about">
+    <div class="container">
+        <div class="about-card">
+            <h2 class="section-title">✨ نبذة عن Gulf ✨</h2>
+            <p>Gulf Cafe & Restaurant يقدم أكل لذيذ مع جلسات خارجية وخدمة توصيل سريعة. نتميز بأجواء عصرية ومريحة، قهوة ممتازة، وحلويات لا تقاوم. خبرتنا في حلوان تجعلنا الوجهة الأولى لعشاق الأكلات الشرقية والغربية.</p>
+        </div>
+    </div>
+</section>
+
+<section id="services">
+    <div class="container">
+        <h2 class="section-title">خدماتنا المميزة</h2>
+        <div class="services-grid">
+            <div class="service-item"><i class="fas fa-tree"></i><h3>🌴 Outdoor seating</h3></div>
+            <div class="service-item"><i class="fas fa-truck"></i><h3>🚚 Delivery</h3></div>
+            <div class="service-item"><i class="fas fa-car"></i><h3>🚗 Drive-through</h3></div>
+            <div class="service-item"><i class="fas fa-shopping-bag"></i><h3>🛍️ Takeaway</h3></div>
+            <div class="service-item"><i class="fas fa-utensils"></i><h3>🍽️ Dine-in</h3></div>
+        </div>
+        <div class="extra-features">
+            <div class="features-list">
+                <span><i class="fas fa-wheelchair"></i> مدخل لذوي الهمم</span>
+                <span><i class="fas fa-music"></i> موسيقى حية</span>
+                <span><i class="fas fa-wifi"></i> واي فاي مجاني</span>
+                <span><i class="fas fa-fire"></i> مدفأة</span>
+                <span><i class="fas fa-child"></i> مناسب للعائلات</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="gallery">
+    <div class="container">
+        <h2 class="section-title">📸 معرض الأكلات والأجواء</h2>
+        <div class="gallery-grid">
+            <div class="gallery-item"><img src="images/gallery1.jpg" alt="طبق شاورما"></div>
+            <div class="gallery-item"><img src="images/gallery2.jpg" alt="بيتزا طازجة"></div>
+            <div class="gallery-item"><img src="images/gallery3.jpg" alt="مشروبات ساخنة"></div>
+            <div class="gallery-item"><img src="images/gallery4.jpg" alt="جلسات خارجية"></div>
+            <div class="gallery-item"><img src="images/gallery6.jpg" alt="حلويات شهية"></div>
+        </div>
+    </div>
+</section>
+
+<section id="menu">
+    <div class="container menu-section">
+        <h2 style="font-size:2.2rem;">📋 قائمة طعامنا</h2>
+        <p style="margin: 15px 0 35px; font-size:1.2rem;">تصفح المنيو الكامل على فيسبوك</p>
+        <a href="https://www.facebook.com/profile.php?id=100091669120386" target="_blank" class="menu-btn">
+            <i class="fab fa-facebook-f"></i> افتح المنيو على فيسبوك
+        </a>
+    </div>
+</section>
+
+<footer id="footer">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <img src="images/hero.jpg" alt="شعار Gulf Cafe">
+            </div>
+            <div class="footer-info">
+                <p><i class="fas fa-map-pin"></i> حلوان – شارع التسعين، بجوار النادي الاجتماعي</p>
+                <p><i class="fas fa-phone-alt"></i> 01122166715</p>
+                <p><i class="fab fa-whatsapp"></i> واتساب: 20 11 22166715</p>
+            </div>
+            <div class="footer-social">
+                <a href="https://www.facebook.com/Gulf-Cafee-104707479260120/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://wa.me/201122166715" target="_blank"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+        <div class="copyright">
+            © 2025 Gulf Cafe & Restaurant – أفضل أكلات وكافيه في حلوان
+        </div>
+    </div>
+</footer>
+
+<script>
+    document.querySelectorAll('.nav-links a').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+            const href = this.getAttribute('href');
+            if (href && href.startsWith('#')) {
+                e.preventDefault();
+                const target = document.querySelector(href);
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            }
+        });
+    });
+</script>
+</body>
+</html>
